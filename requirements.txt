@@ -1,0 +1,5 @@
+opencv-python
+face_recognition
+numpy
+# dlib 是 face_recognition 的依赖，但在 Windows 上可能需要手动安装预编译的 whl 或安装 C++ 构建工具
+# 建议使用: pip install dlib
